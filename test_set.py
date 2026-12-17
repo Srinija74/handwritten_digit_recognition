@@ -19,6 +19,7 @@ labels = np.argmax(Y_test, axis=0)
 acc = np.mean(predictions == labels)
 
 print(f"Test Accuracy: {acc*100:.2f}%")
+# Test Accuracy: 97.94%
 
 
 

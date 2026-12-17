@@ -122,8 +122,3 @@ if __name__ == "__main__":
     W1, b1, W2, b2 = train(X_train, Y_train, hidden_size, alpha, epochs, batch_size)
     np.savez_compressed("mnist_model.npz", W1=W1, b1=b1, W2=W2, b2=b2)
     print("Model saved to mnist_model.npz")
-
-
-
-
-

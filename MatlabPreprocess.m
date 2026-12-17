@@ -1,5 +1,5 @@
 % image read 
-img = imread("handwritten_digits\nine.jpeg");
+img = imread("handwritten_digits\eight_edge.jpeg");
 img = im2gray(img);
 img = im2double(img);
 
@@ -18,8 +18,8 @@ canvas(offset(1) + (1:target_size(1)), offset(2) + (1:target_size(2))) = digit;
 
 imshow(canvas);
 
-writematrix(reshape(canvas.', [], 1), "matlab_generated_inputs/nine.csv");
-imwrite(canvas, "matlab_output_images\nine_28x28.png");
+writematrix(reshape(canvas.', [], 1), "matlab_generated_inputs/eight_edge.csv");
+imwrite(canvas, "matlab_output_images\eight_edge_28x28.png");
 
 
 
